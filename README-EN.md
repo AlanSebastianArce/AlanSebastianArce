@@ -1,7 +1,7 @@
 <!--Buttons and redirection to the Spanish version-->
 
 <div align="center">
-  <a href="./README.md" title="Switch to the Spanish Version">
+  <a href="https://github.com/AlanSebastianArce" title="Switch to the Spanish version on the Overview tab.">
     <img src="./assets/button-version-es.svg" alt="Versión {ES} - Idioma Español" height="52" />
   </a>
 </div>
