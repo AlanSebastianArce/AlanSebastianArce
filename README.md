@@ -22,7 +22,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Ubuntu,sans-serif&duration=3000&pause=6000&repeat=false&height=127&weight=400&size=45&color=9139C1&center=false&vCenter=true&width=334&lines=Mi+nombre+es%3A;Mi+nombre+es%3A" alt="Mi nombre es:"/><a href="https://www.linkedin.com/in/alansebastianarce"><img src="https://readme-typing-svg.demolab.com/?font=Dr+Sugiyama&multiline=false&duration=3000&pause=4100&repeat=true&height=103&weight=400&size=68&color=0870B0&center=false&vCenter=false&width=480&lines=Alan+Sebastian+Arce" alt="Alan Sebastian Arce"/></a>
+<img align="top" src="https://readme-typing-svg.demolab.com/?font=Ubuntu,sans-serif&duration=3000&pause=6000&repeat=false&height=100&weight=400&size=41&color=9139C1&center=false&vCenter=true&width=312&lines=Mi+nombre+es%3A;Mi+nombre+es%3A" alt="Mi nombre es:"/><a href="https://www.linkedin.com/in/alansebastianarce"><img align="top" src="https://readme-typing-svg.demolab.com/?font=Dr+Sugiyama&multiline=false&duration=3000&pause=4100&repeat=true&height=100&weight=400&size=68&color=0870B0&center=false&vCenter=true&width=475&lines=Alan+Sebastian+Arce" alt="Alan Sebastian Arce"/></a>
 
 </div>
 
