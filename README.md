@@ -378,7 +378,7 @@ No implican afiliación, patrocinio ni respaldo de GitHub. <a href="https://octo
 <td><sub><b>Mío:</b> el diseño completo.</sub></td>
 </tr>
 <tr>
-<td><sub><code>welcome-es.svg</code><br><code>welcome-en.svg</code></sub></td>
+<td><sub><code>welcome-es.svg</code><br><code>welcome-en.svg</code></sub><br><sub><code>welcome-es-vertical.svg</code><br><code>welcome-en-vertical.svg</code></sub></td>
 <td><sub><b>Mío:</b> la composición y la animación, creadas con asistencia de IA.<br><b>De terceros:</b> los Octocats (GitHub) y la tipografía de base (Cormorant Garamond).</sub></td>
 </tr>
 <tr>
