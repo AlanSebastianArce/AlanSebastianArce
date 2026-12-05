@@ -378,7 +378,7 @@ Their inclusion does not imply affiliation with, sponsorship by, or endorsement 
 <td><sub><b>Mine:</b> the entire design.</sub></td>
 </tr>
 <tr>
-<td><sub><code>welcome-es.svg</code><br><code>welcome-en.svg</code></sub></td>
+<td><sub><code>welcome-es.svg</code><br><code>welcome-en.svg</code></sub><br><sub><code>welcome-es-vertical.svg</code><br><code>welcome-en-vertical.svg</code></sub></td>
 <td><sub><b>Mine:</b> the composition and animation, created with AI assistance.<br><b>Third-party:</b> the Octocats (GitHub) and the base typeface (Cormorant Garamond).</sub></td>
 </tr>
 <tr>
