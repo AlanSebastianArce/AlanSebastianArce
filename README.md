@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/AlanSebastianArce" title="Mi perfil de GitHub">
-    <img src="./assets/welcome-es.svg" alt="Bienvenidos a mi Perfil de GitHub !!!" width="100%">
+    <img src="./assets/welcome-es-vertical.svg" alt="Bienvenidos a mi Perfil de GitHub !!!" width="100%">
   </a>
 </p>
 
